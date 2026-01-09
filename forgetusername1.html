@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Forgot Password</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap 3 -->
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+
+    <!-- jQuery & Bootstrap JS -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #e8f5e9;
+        }
+
+        .forgot-box {
+            width: 420px;
+            background: #fff;
+            padding: 30px;
+            margin: 50px auto;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        input[type="email"] {
+            width: 100%;
+            padding: 10px;
+            margin-top: 10px;
+        }
+
+        .btn-custom {
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- Logo -->
+<div class="text-center">
+    <a href="home.html">
+        <img src="logo.jpg" alt="Logo" style="width:80px;">
+    </a>
+</div>
+
+<!-- Forgot Password Box -->
+<div class="forgot-box">
+    <h3><b>Forgot Password</b></h3>
+
+    <p>
+        <i>
+        Enter your registered email address.  
+        You will receive instructions to reset your password.
+        </i>
+    </p>
+
+    <form>
+        <label>Email ID</label>
+        <input type="email" placeholder="Enter Email ID" required>
+
+        <h6 style="margin-top:15px;">
+            Not Registered Yet?
+            <a href="userregisteration.html">Click here</a>
+        </h6>
+
+        <button type="button"
+                class="btn btn-info btn-lg btn-custom"
+                data-toggle="modal"
+                data-target="#successModal">
+            Submit
+        </button>
+    </form>
+</div>
+
+<!-- Success Modal -->
+<div class="modal fade" id="successModal" role="dialog">
+    <div class="modal-dialog modal-sm">
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal">&times;</button>
+                <h4 class="modal-title">Success</h4>
+            </div>
+
+            <div class="modal-body text-center">
+                <p>Reset instructions have been sent to your registered email ID.</p>
+                <button class="btn btn-success" data-dismiss="modal">Close</button>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
